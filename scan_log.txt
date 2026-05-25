@@ -1,0 +1,10 @@
+[SAFE] safe_file.txt scanned at 2026-05-22 16:45:37.649957
+[SAFE] safe_file.txt scanned at 2026-05-22 16:49:07.268693
+[SAFE] safe_file.txt scanned at 2026-05-25 20:21:01.539143
+[SAFE] spyware_file.txt scanned at 2026-05-25 20:21:01.556221
+[SAFE] safe_file.txt scanned at 2026-05-25 20:21:39.585094
+[INFECTED] spyware_file.txt quarantined at 2026-05-25 20:21:39.632893
+[SAFE] safe_file.txt scanned at 2026-05-25 20:23:50.327407
+[SAFE] trojan_file.txt scanned at 2026-05-25 20:23:50.347992
+[SAFE] safe_file.txt scanned at 2026-05-25 20:25:57.112774
+[INFECTED] trojan_file.txt quarantined at 2026-05-25 20:25:57.117203
